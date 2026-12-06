@@ -2,6 +2,7 @@
 All the numbers here are from my own notebook run, and they are also in `results.json`.The setting is: γ = 0.95, start stock 5, the endless-shop scoring rule (`score_policy`),
 ten seeds (0–9), Q-learning with the default settings (α = 0.5 that gets smaller with half-life 50,
 ε = 0.2), and the sweep with 30 episodes of 100 days for each of the 11 levels (33,000 days).
+
 ## 1. What was held identical
 
 **What I wrote and what was given.** I wrote three functions: `bellman_backup` (the one-step look ahead
